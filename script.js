@@ -1,0 +1,2 @@
+document.getElementById('year').textContent = new Date().getFullYear();
+const form=document.getElementById('contact-form');form.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(form).entries());const r=['name','phone','email','location'];const m=r.filter(k=>!d[k]||String(d[k]).trim().length===0);if(m.length){alert('Please fill required fields: '+m.join(', '));return;}alert('Thanks. Form is configured for client-side only. Wire this to a service to receive submissions.');});
